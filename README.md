@@ -104,4 +104,4 @@ Live Website: To be added
 
 Project: Yatriva - Explore the World
 Course: Web Design
-Review: Review 3
+website link: https://daksh-rathore.github.io/yatriva-website/
