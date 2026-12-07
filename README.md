@@ -80,9 +80,7 @@ Update it to match the actual files in your project.
 
 ## 8. Template Attribution
 
-Template name: To be verified
-Template source: To be added
-Template licence: To be verified
+Template name: Explore The World
 
 The original template source and licence will be documented
 after verification.
@@ -96,9 +94,9 @@ Testing results will be documented in TEST_CASES.md.
 
 ## 10. Deployment
 
-GitHub Repository: To be added
+GitHub Repository: Yatriva
 
-Live Website: To be added
+Live Website: https://daksh-rathore.github.io/yatriva-website/
 
 ## 11. Author
 
