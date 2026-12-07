@@ -10,11 +10,10 @@ Review: Review 3
 
 ## 1. Template Information
 
-Original Template Name: To be verified
+Original Template Name: Yatriva
 
-Original Template Source: To be added
+Original Template Source: https://daksh-rathore.github.io/yatriva-website/
 
-Template Licence: To be verified
 
 ## 2. Customization Record
 
